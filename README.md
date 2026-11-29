@@ -1,3 +1,3 @@
-Daten für die App Schneeeule, verschlüsselt.
+Daten der App Schneeeule.
 
-Diese Dateien werden automatisch erzeugt. Bitte nicht von Hand ändern.
+Seit 30.11.2026 liegen sie beim eigenen Dienst, nicht mehr hier. Die Dateien fehlen mit Absicht: so fragt auch eine ältere App sofort die frische Adresse. Der letzte Stand steht in der Geschichte dieses Repos.
